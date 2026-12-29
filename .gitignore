@@ -13,3 +13,4 @@ usercache.json
 usernamecache.json
 observable_announce
 config/sodium-fingerprint.json
+/.cache
