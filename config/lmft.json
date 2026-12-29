@@ -1,3 +1,4 @@
 {
-  "disableIngameError": false
+  "disableIngameError": false,
+  "showToOnlyPrivileged": false
 }

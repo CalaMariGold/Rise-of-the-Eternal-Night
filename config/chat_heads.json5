@@ -1,7 +1,11 @@
 {
+	"renderPosition": "BEFORE_NAME",
+	"threeDeeNess": 0.0,
 	"offsetNonPlayerText": true,
 	"senderDetection": "UUID_AND_HEURISTIC",
 	"smartHeuristics": true,
 	"handleSystemMessages": true,
-	"nameAliases": { }
+	"drawShadow": true,
+	"nameAliases": { },
+	"detectNameAliases": true
 }
